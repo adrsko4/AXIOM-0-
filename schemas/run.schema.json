@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AXIOM-LAB run record (draft)",
+  "type": "object",
+  "required": ["schema_version", "synthetic", "run_id", "gpu_group_id", "provider_group_id", "session_id", "mode", "feature_values", "feature_units", "context", "source", "quality_flags", "label", "label_provenance", "elapsed_ms"],
+  "properties": {
+    "schema_version": {"const": "0.1-draft"},
+    "synthetic": {"type": "boolean"},
+    "run_id": {"type": "string", "minLength": 1},
+    "gpu_group_id": {"type": ["string", "null"]},
+    "provider_group_id": {"type": ["string", "null"]},
+    "session_id": {"type": "string", "minLength": 1},
+    "mode": {"enum": ["GENESIS", "PREFLIGHT", "LIVE", "PASSIVE"]},
+    "feature_values": {"type": "object", "additionalProperties": {"type": ["number", "null"]}},
+    "feature_units": {"type": "object", "additionalProperties": {"type": "string"}},
+    "context": {"type": "object"},
+    "source": {"type": "string", "minLength": 1},
+    "quality_flags": {"type": "array", "items": {"type": "string"}},
+    "label": {"enum": ["matched", "mismatched", null]},
+    "label_provenance": {"type": ["string", "null"]},
+    "elapsed_ms": {"type": ["number", "null"], "minimum": 0}
+  },
+  "allOf": [{"if": {"properties": {"synthetic": {"const": false}}}, "then": {"properties": {"gpu_group_id": {"type": "string", "minLength": 1}}}}]
+}

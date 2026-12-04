@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1-draft",
+  "synthetic": true,
+  "run_id": "example-only",
+  "gpu_group_id": "demo-group",
+  "provider_group_id": null,
+  "session_id": "demo-session",
+  "workload_id": null,
+  "challenge_seed": 42,
+  "timestamp": null,
+  "gpu_family": null,
+  "driver_version": null,
+  "cuda_version": null,
+  "kernel_hash": null,
+  "mode": "PREFLIGHT",
+  "mig_profile": null,
+  "feature_values": {
+    "memory_bandwidth": null
+  },
+  "feature_units": {
+    "memory_bandwidth": "GB/s"
+  },
+  "context": {},
+  "source": "synthetic documentation fixture",
+  "quality_flags": [
+    "NOT_MEASURED"
+  ],
+  "label": null,
+  "label_provenance": null,
+  "elapsed_ms": null
+}

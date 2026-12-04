@@ -1,0 +1,15 @@
+phase,category,usd,condition
+M0,AI hardware and workstation,5000,Approved quotes and ownership terms
+M0,Incorporation and company operations,3000,Only eligible costs; capital contribution separately authorized
+M0,Founder research support gross,2000,Explicit contract authorization and legal review
+M1,Measurement engineering,5000,Authorized implementation
+M1,GPU rental and data collection,2000,Authorized access
+M1,Company operations and compliance,1000,Eligible actual or agreed fixed costs
+M2,Measurement engineering,7000,Authorized implementation
+M2,GPU rental and data collection,5000,Authorized access
+M3,GPU rental and data collection,3000,Authorized access
+M3,Nonlinear modelling and grouped validation,7000,Reproducible analysis
+M3,Independent replication and overhead testing,2000,Authorized tests
+M4,Independent replication and overhead testing,3000,Authorized tests
+M4,Company operations and compliance,2000,Eligible actual or agreed fixed costs
+M4,Documentation and release,3000,Reproducible release

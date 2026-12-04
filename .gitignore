@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AXIOM-LAB private research artifacts
+/target/
+/data/raw/
+/data/private/
+/private/
+*.pem
+*.key
+*.secret
+.env.*
